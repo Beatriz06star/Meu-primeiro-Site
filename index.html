@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Setup Gamer</title>
+
+    <!-- Fonte Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Estilo externo -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="dark-overlay"></div>
+
+    <!-- Barra lateral -->
+    <div class="social-bar">
+        <a href="https://www.twitch.tv/crystalsix_" target="_blank"><i class="fab fa-twitch"></i></a>
+        <a href="https://x.com/beabarjunks" target="_blank"><i class="fab fa-x"></i></a>
+        <a href="https://www.instagram.com/beatriz.junqueira/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://discord.gg/qFzg3cEZX6" target="_blank"><i class="fab fa-discord"></i></a>
+    </div>
+
+    <!-- Seção de boas-vindas -->
+    <section class="welcome">
+        <div class="welcome-content">
+            <img src="https://i.ibb.co/r25n7YSJ/image.png" alt="Minha Foto" class="profile-pic" />
+            <h2>Olá!</h2>
+            <p>Role para baixo👇</p>
+        </div>
+    </section>
+
+    <!-- Seções principais -->
+    <section class="info-section">
+        <div class="card-container">
+
+            <!-- GAMING SETUP -->
+            <div class="info-card animate-on-scroll gaming-setup">
+                <h3>🎮 GAMING SETUP</h3>
+                <div class="gaming-items">
+
+                    <a href="https://www.kabum.com.br/produto/129691/teclado-mecanico-gamer-redragon-kumara-anti-ghosting-led-vermelho-switch-outemu-blue-abnt2-branco-k552w-2-pt-blue" target="_blank"
+                        class="gaming-item">
+                        <img src="	https://i.ibb.co/JRc1wz3W/image.png" alt="Teclado">
+                        <div><strong>Keyboard:</strong> Teclado Mecânico Gamer Redragon Kumara/Outemu</div>
+                    </a>
+
+                    <a href="-" target="_blank"
+                        class="gaming-item">
+                        <img src="https://i.ibb.co/60yzvQ1F/image.png" alt="Monitor">
+                        <div><strong>Monitor:</strong>Monitor Gamer Mancer Valak UZ32/32 Pol-Curvo</div>
+                    </a>
+
+                    <a href="https://www.kabum.com.br/produto/112947/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-branco-910-005794?utm_id=22446425999&gad_source=1&gad_campaignid=22446425999&gclid=Cj0KCQjwu7TCBhCYARIsAM_S3NjQoeJXn6mtceF5SWT-_9oQNdMGJbVKtcLbr2L4KaiiG5s8-_Pv4PkaAg-lEALw_wcB"
+                        target="_blank" class="gaming-item">
+                        <img src="https://i.ibb.co/wNxTsy9B/image.png" alt="Mouse">
+                        <div><strong>Mouse:</strong>Mouse Gamer Logitech G203, RGB- 8.000 DPI</div>
+                    </a>
+
+                    <a href="https://www.kabum.com.br/produto/405787/headset-gamer-havit-h2002d-drivers-53mm-p3-xbox-one-e-ps4-rosa-hv-h2002p?utm_id=22446425996&gad_source=1&gad_campaignid=22446425996&gclid=Cj0KCQjwu7TCBhCYARIsAM_S3Njr9XnRAXZ8ur6N9s3KcUBvPX94mk4GxMMsO6CEqXykTB_nC9f5RyIaAmOsEALw_wcB" target="_blank"
+                        class="gaming-item">
+                        <img src="	https://i.ibb.co/ycHVwVd3/image.png" alt="Headset">
+                        <div><strong>Headset:</strong> Headset Gamer Havit H2002D - Rosa</div>
+                    </a>
+
+                </div>
+            </div>
+
+
+            <!-- RANKS -->
+            <div class="info-card animate-on-scroll">
+                <h3>🏆 RANKS</h3>
+                <p>Valorant: <strong>Imortal 1</strong></p>
+                <img src="https://static.wikia.nocookie.net/valorant/images/d/d2/Competitive_Tier_21_Rank.png"
+                    alt="Rank" class="rank-img">
+            </div>
+
+            <!-- ROLES -->
+            <div class="info-card animate-on-scroll">
+                <h3>📜 ROLES</h3>
+                <p>Suporte</p>
+            </div>
+
+            <!-- LINKS -->
+            <div class="info-card animate-on-scroll">
+                <h3>🔗 LINKS</h3>
+                <a href="https://konect.gg/you" target="_blank">Konect.gg/you</a><br>
+                <a href="https://twitch.tv/seuuser" target="_blank">Twitch</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Script para animação -->
+    <script>
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                } else {
+                    entry.target.classList.remove('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+
+</html>
